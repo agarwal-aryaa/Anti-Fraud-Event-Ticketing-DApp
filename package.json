@@ -1,0 +1,26 @@
+{
+  "name": "anti-fraud-event-ticketing-dapp",
+  "version": "1.0.0",
+  "description": "Anti-fraud event ticketing DApp (Solidity + Ganache + Express + MongoDB + React)",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "ganache": "node scripts/ganache.js",
+    "compile": "node scripts/compile.js",
+    "deploy": "node scripts/deploy.js",
+    "seed": "npm --prefix backend run seed",
+    "seed:demo": "npm --prefix backend run seed:demo",
+    "backend": "npm --prefix backend start",
+    "frontend": "npm --prefix frontend run dev",
+    "build": "npm run compile && npm --prefix frontend run build",
+    "test:contracts": "node --test test/contract.test.js",
+    "test:backend": "npm --prefix backend test",
+    "test": "npm run compile && npm run test:contracts && npm run test:backend"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ethers": "^6.13.4",
+    "ganache": "^7.9.2",
+    "solc": "0.8.26"
+  }
+}
